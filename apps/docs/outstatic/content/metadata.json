@@ -1,6 +1,6 @@
 {
-  "commit": "8020990a3bb1c3ad11de00503b2e3abd19e62883",
-  "generated": "2026-12-12T12:44:40.288Z",
+  "commit": "70eb380a5dc3ffb87603967159c3a466b4b314bd",
+  "generated": "2026-12-12T12:44:47.554Z",
   "metadata": [
     {
       "__outstatic": {
@@ -96,94 +96,6 @@
       "description": "",
       "slug": "local-developmentx",
       "title": "Local Development"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "428566543",
-        "path": "content/docs/(latest)/access-integration/environment-variables.mdx"
-      },
-      "collection": "access-integration",
-      "description": "",
-      "slug": "environment-variablesx",
-      "title": "Environment Variables"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "3641884063",
-        "path": "content/docs/(latest)/access-integration/api-keys.mdx"
-      },
-      "collection": "access-integration",
-      "description": "Learn how API keys work and unlock PRO features for your self-hosted Outstatic instance.",
-      "slug": "api-keysx",
-      "title": "API Keys"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "1479938854",
-        "path": "content/docs/(latest)/access-integration/commit-messages.mdx"
-      },
-      "collection": "access-integration",
-      "description": "Learn the scoped commit message format Outstatic uses so you can detect content, media, and config changes in Vercel, GitHub Actions, and other deployment tools.",
-      "slug": "commit-messagesx",
-      "title": "Commit Messages"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "3724678227",
-        "path": "content/docs/(latest)/access-integration/roles.mdx"
-      },
-      "collection": "access-integration",
-      "description": "Learn how roles in Outstatic PRO help your team work faster and safer.",
-      "slug": "rolesx",
-      "title": "Roles & Permissions"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "3151125476",
-        "path": "content/docs/(latest)/access-integration/setting-up-github-authentication.mdx"
-      },
-      "collection": "access-integration",
-      "description": "Setting up GitHub Authentication for Outstatic.",
-      "slug": "setting-up-github-authenticationx",
-      "title": "Setting up GitHub Authentication"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "415820233",
-        "path": "content/docs/(latest)/access-integration/type-generation.mdx"
-      },
-      "collection": "access-integration",
-      "description": "Generate TypeScript types from your content schemas",
-      "slug": "type-generationx",
-      "title": "Type Generation"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "4155752230",
-        "path": "content/docs/(latest)/access-integration/github-apps-authentication.mdx"
-      },
-      "collection": "access-integration",
-      "description": "",
-      "slug": "github-apps-authenticationx",
-      "title": "GitHub Apps Authentication"
-    },
-    {
-      "__outstatic": {
-        "commit": "",
-        "hash": "3199939821",
-        "path": "content/docs/(latest)/access-integration/fetching-data.mdx"
-      },
-      "collection": "access-integration",
-      "description": "",
-      "slug": "fetching-datax",
-      "title": "Fetching data"
     },
     {
       "__outstatic": {
@@ -316,23 +228,6 @@
       "description": "",
       "slug": "using-with-next-js-12x",
       "title": "Using with Next.js 12"
-    },
-    {
-      "__outstatic": {
-        "commit": "01f36f1dad2b7aa679d4f94d8c7a949be870ba04",
-        "hash": "279598823",
-        "path": "content/docs/(latest)/access-integration/type-generation.mdx"
-      },
-      "author": {
-        "name": "Andre Vitorio",
-        "picture": "https://avatars.githubusercontent.com/u/1417109?v=4"
-      },
-      "collection": "access-integration",
-      "description": "Generate TypeScript types from your content schemas",
-      "publishedAt": "2026-06-03T18:36:35.229Z",
-      "slug": "type-generation",
-      "status": "published",
-      "title": "Type Generation"
     }
   ]
 }
