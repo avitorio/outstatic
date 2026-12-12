@@ -1,6 +1,6 @@
 {
-  "commit": "6b293a4da5841700c5563bf92c01ddcc60952e30",
-  "generated": "2026-12-12T12:45:02.994Z",
+  "commit": "",
+  "generated": "Sat, 12 Dec 2026 12:49:27 GMT",
   "metadata": [
     {
       "__outstatic": {
@@ -228,6 +228,138 @@
       "description": "",
       "slug": "using-with-next-js-12x",
       "title": "Using with Next.js 12"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1300166730",
+        "path": "/content/docs/v1.4/environment-variables.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Environment variables for an Outstatic v1.4 install, including the GitHub repository slug, branch, content path, and OAuth app credentials.",
+      "slug": "environment-variablesx",
+      "title": "Environment Variables"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1785025150",
+        "path": "/content/docs/v1.4/custom-fields.mdx"
+      },
+      "collection": "v1.4",
+      "description": "In Outstatic v1.4, add custom fields to a collection from the dashboard and use the generated camel-case ids when you fetch documents.",
+      "slug": "custom-fieldsx",
+      "title": "Custom Fields"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2775266760",
+        "path": "/content/docs/v1.4/faqs.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Outstatic v1.4 answers: importing a Markdown blog, where files are stored, hosting beyond Vercel, and fixing login or repository access.",
+      "slug": "faqsx",
+      "title": "FAQs"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "945279106",
+        "path": "/content/docs/v1.4/index.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Archived Outstatic v1.4 documentation for sites that have not upgraded, including setup, editing, data fetching, custom fields, and FAQs.",
+      "slug": "indexx",
+      "title": "Outstatic v1.4"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "718348969",
+        "path": "/content/docs/v1.4/fetching-data.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Fetch Outstatic v1.4 collections and documents in Next.js with the built-in helpers, including queries against the generated metadata database.",
+      "slug": "fetching-datax",
+      "title": "Fetching data"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1139499331",
+        "path": "/content/docs/v1.4/github-apps-authentication.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Create a GitHub App for Outstatic v1.4 and use its client id and secret instead of an OAuth app when you configure dashboard sign-in.",
+      "slug": "github-apps-authenticationx",
+      "title": "GitHub Apps Authentication"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1999544862",
+        "path": "/content/docs/v1.4/getting-started.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Set up Outstatic v1.4 with a GitHub OAuth app or GitHub App, then deploy the Vercel starter or add Outstatic to an existing Next.js website.",
+      "slug": "getting-startedx",
+      "title": "Getting started"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2607975446",
+        "path": "/content/docs/v1.4/the-content-editor.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Use the Outstatic v1.4 content editor to write Markdown, style a selection, and insert images or other blocks from the slash command menu.",
+      "slug": "the-content-editorx",
+      "title": "The content editor"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3514532473",
+        "path": "/content/docs/v1.4/introduction.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Outstatic v1.4 is a Next.js CMS that saves content to GitHub. Learn how documents are stored and what you need before getting started.",
+      "slug": "introductionx",
+      "title": "Introduction"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1563243965",
+        "path": "/content/docs/v1.4/migrating-to-v1.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Move Outstatic to v1 by removing the pages router routes and adding the App Router dashboard page plus the matching API route handler.",
+      "slug": "migrating-to-v1x",
+      "title": "Migrating to v1"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1895051141",
+        "path": "/content/docs/v1.4/using-with-next-js-12.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Run Outstatic on Next.js 12 and the pages router by installing a release before v1.0 and adding the dashboard and API routes under pages.",
+      "slug": "using-with-next-js-12x",
+      "title": "Using with Next.js 12"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3400844226",
+        "path": "/content/docs/v1.4/local-development.mdx"
+      },
+      "collection": "v1.4",
+      "description": "Develop an Outstatic v1.4 site locally after deploying to Vercel by cloning the repo and creating a separate GitHub OAuth app for localhost.",
+      "slug": "local-developmentx",
+      "title": "Local Development"
     }
   ]
 }
