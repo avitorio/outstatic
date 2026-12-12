@@ -1,11 +1,5 @@
 [
   {
-    "title": "Getting Started",
-    "slug": "getting-started",
-    "path": "content/docs/(latest)/(getting-started)",
-    "parent": "latest"
-  },
-  {
     "title": "Access Integration",
     "slug": "access-integration",
     "path": "content/docs/(latest)/access-integration",
