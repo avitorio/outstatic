@@ -7,6 +7,7 @@ import { useGetMetadata } from '@/utils/hooks/use-get-metadata'
 import useOid from '@/utils/hooks/use-oid'
 import { useOutstatic } from '@/utils/hooks/use-outstatic'
 import { stringifyMetadata } from '@/utils/metadata/stringify'
+import type { OutstaticSchema } from '@/utils/metadata/types'
 import { Trash } from 'lucide-react'
 import { useState } from 'react'
 import { Button } from '@/components/ui/shadcn/button'
@@ -41,6 +42,8 @@ type DeleteDocumentButtonProps = {
   title?: string
 }
 
+const trimLeadingSlash = (path = '') => path.replace(/^\/+/, '')
+
 export const DeleteDocumentButton = ({
   slug,
   extension,
@@ -63,7 +66,7 @@ export const DeleteDocumentButton = ({
     onOpenChange?.(next)
   }
   const [deleting, setDeleting] = useState(false)
-  const { repoOwner, repoSlug, repoBranch, ostContent, session } =
+  const { repoOwner, repoSlug, repoBranch, monorepoPath, ostContent, session } =
     useOutstatic()
   const blockDemoWrite = useDemoWriteGuard()
   const fetchOid = useOid()
@@ -117,7 +120,8 @@ export const DeleteDocumentButton = ({
       if (!path) throw new Error('Failed to fetch path or directory')
 
       // remove post markdown file
-      capi.removeFile(isSingleton ? path : `${path}/${slug}.${extension}`)
+      const deletedPath = isSingleton ? path : `${path}/${slug}.${extension}`
+      capi.removeFile(deletedPath)
 
       // For singletons, remove from singletons.json and delete schema.json
       if (isSingleton) {
@@ -139,7 +143,18 @@ export const DeleteDocumentButton = ({
       // remove post from metadata.json
       metadata.generated = new Date().toISOString()
       metadata.commit = hashFromUrl(commitUrl)
-      const newMeta = metadata.metadata.filter((post) => post.slug !== slug)
+      // Slugs are only unique within a collection, and a metadata rebuild stores
+      // the folder name as the collection, so match on the file path as well.
+      const deletedMetadataPath = trimLeadingSlash(
+        deletedPath.replace(monorepoPath, '')
+      )
+      const newMeta = metadata.metadata.filter(
+        (post) =>
+          !(post.slug === slug && post.collection === collection) &&
+          trimLeadingSlash(
+            (post as Partial<OutstaticSchema>).__outstatic?.path
+          ) !== deletedMetadataPath
+      )
       capi.replaceFile(
         `${ostContent}/metadata.json`,
         stringifyMetadata({ ...metadata, metadata: newMeta })
