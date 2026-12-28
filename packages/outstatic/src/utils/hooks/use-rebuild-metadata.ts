@@ -139,7 +139,7 @@ export const useRebuildMetadata = ({
           ...parsedMatter.data,
           slug:
             parsedMatter.data.slug ??
-            fileData.path.replace(/^.+\/(.+)\.(md|mdoc|mdx)?/, '$1'),
+            fileData.path.replace(/^(?:.*\/)?([^/]+)\.(?:md|mdoc|mdx)$/, '$1'),
           __outstatic: {
             commit: fileData.commit,
             hash: `${state.result()}`,
